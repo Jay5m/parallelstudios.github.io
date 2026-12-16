@@ -1,0 +1,138 @@
+# Dev panel for parallelstudios.cc (https://parallelstudios.cc/admin)
+# Edits are committed straight to the public site repo; GitHub Pages
+# redeploys automatically, so changes go live in about a minute.
+# Only GitHub accounts with write access to the repo can save.
+
+backend:
+  name: github
+  repo: Jay5m/parallelstudios.github.io
+  branch: main
+  commit_messages:
+    create: "Add {{collection}} “{{slug}}”"
+    update: "Update {{collection}}"
+    delete: "Remove {{collection}} “{{slug}}”"
+    uploadMedia: "Upload “{{path}}”"
+    deleteMedia: "Delete “{{path}}”"
+
+site_url: https://parallelstudios.cc
+display_url: https://parallelstudios.cc
+logo_url: /logo.svg
+
+media_folder: uploads
+public_folder: /uploads
+
+collections:
+  - name: scripts
+    label: Scripts
+    icon: deployed_code
+    description: Everything shown on the Scripts page. The first script is featured on the home page.
+    files:
+      - name: scripts
+        label: All scripts
+        file: content/scripts.json
+        format: json
+        fields:
+          - name: scripts
+            label: Scripts
+            label_singular: Script
+            widget: list
+            summary: "{{fields.name}} · {{fields.status}}"
+            fields:
+              - { name: name, label: Name, widget: string }
+              - name: status
+                label: Status
+                widget: select
+                options: ["Released", "In development"]
+                default: "In development"
+              - { name: summary, label: One-line summary, widget: string }
+              - name: description
+                label: Description
+                widget: markdown
+                hint: Supports headings, lists, links and code blocks.
+              - { name: image, label: Cover image, widget: image, required: false }
+              - name: gallery
+                label: Screenshots
+                label_singular: Screenshot
+                widget: list
+                required: false
+                field: { name: image, label: Image, widget: image }
+              - name: tags
+                label: Tags
+                widget: list
+                required: false
+                hint: e.g. Lua, React, QBCore
+              - name: features
+                label: Features
+                label_singular: Feature
+                widget: list
+                required: false
+              - name: links
+                label: Links
+                label_singular: Link
+                widget: list
+                required: false
+                summary: "{{fields.label}}"
+                fields:
+                  - { name: label, label: Button text, widget: string }
+                  - { name: href, label: URL, widget: string }
+
+  - name: changelog
+    label: Changelog
+    icon: history
+    description: Posts on the Changelog page, newest first.
+    files:
+      - name: changelog
+        label: All posts
+        file: content/changelog.json
+        format: json
+        fields:
+          - name: entries
+            label: Posts
+            label_singular: Post
+            widget: list
+            add_to_top: true
+            summary: "{{fields.date}} · {{fields.version}} · {{fields.title}}"
+            fields:
+              - name: date
+                label: Date
+                widget: datetime
+                format: YYYY-MM-DD
+                date_format: YYYY-MM-DD
+                time_format: false
+              - { name: version, label: Version, widget: string, hint: "e.g. v1.2 or Announcements 1.1" }
+              - { name: title, label: Title, widget: string }
+              - name: body
+                label: Notes
+                widget: markdown
+                hint: "Use ### New, ### Improved and ### Fixed headings with bullet points — they become the filters on the site."
+
+  - name: team
+    label: Team
+    icon: group
+    description: Developers shown on the Team page, in order.
+    files:
+      - name: team
+        label: Developers
+        file: content/team.json
+        format: json
+        fields:
+          - name: developers
+            label: Developers
+            label_singular: Developer
+            widget: list
+            summary: "{{fields.name}} · {{fields.role}}"
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: role, label: Role, widget: string }
+              - { name: avatar, label: Picture, widget: image, required: false }
+              - { name: bio, label: Short bio, widget: text }
+              - { name: skills, label: Skills, widget: list, required: false }
+              - name: links
+                label: Links
+                label_singular: Link
+                widget: list
+                required: false
+                summary: "{{fields.label}}"
+                fields:
+                  - { name: label, label: Label, widget: string }
+                  - { name: href, label: URL, widget: string }

@@ -1,0 +1,32 @@
+{
+  "scripts": [
+    {
+      "name": "Parallel Announcements",
+      "status": "Released",
+      "summary": "A cleaner replacement for txAdmin’s announcement and restart pop-ups.",
+      "description": "Swaps txAdmin’s default Server Announcement and Scheduled Restart notifications for custom NUI cards built in React and TypeScript. Restart warnings count down live, and in the final minute the card stays on screen — even for players who join late.\n\n### Install\n\n```\n# 1. drop the folder into resources/\nensure txadmin-notify\n\n# 2. txAdmin → Settings → Game → Notifications\n#    hide the default announcement + restart popups\n\n# test it in game\n/txnotify_announce Hello everyone\n/txnotify_restart 15\n```",
+      "image": "",
+      "gallery": [],
+      "tags": [
+        "Lua",
+        "React",
+        "TypeScript",
+        "txAdmin"
+      ],
+      "features": [
+        "Announcement card with the admin’s message",
+        "Restart card with a live countdown",
+        "Sticky final-minute countdown (configurable)",
+        "Hides itself when a restart is skipped",
+        "Designed at 1920×1080, scales to any resolution",
+        "Test commands: /txnotify_announce and /txnotify_restart"
+      ],
+      "links": [
+        {
+          "label": "Source on GitHub",
+          "href": "https://github.com/Jay5m/Parallel-Announcements"
+        }
+      ]
+    }
+  ]
+}

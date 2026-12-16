@@ -1,0 +1,10 @@
+{
+  "entries": [
+    {
+      "date": "2026-11-08",
+      "version": "Site 2.0",
+      "title": "New website",
+      "body": "### New\n- Rebuilt the Parallel Studios website from scratch\n- Team page with everyone currently developing at Parallel\n- Changelog page — every update to our scripts lands here\n- Make a ticket page that takes you straight to the right place in Discord\n- Live Discord member count and site views in the top bar"
+    }
+  ]
+}
