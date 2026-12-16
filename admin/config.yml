@@ -103,7 +103,7 @@ collections:
             label_singular: Post
             widget: list
             add_to_top: true
-            summary: "{{fields.date}} · {{fields.version}} · {{fields.title}}"
+            summary: "{{fields.date}} · {{fields.title}}"
             fields:
               - name: date
                 label: Date
@@ -111,12 +111,29 @@ collections:
                 format: YYYY-MM-DD
                 date_format: YYYY-MM-DD
                 time_format: false
-              - { name: version, label: Version, widget: string, hint: "e.g. v1.2 or Announcements 1.1" }
-              - { name: title, label: Title, widget: string }
+              - name: title
+                label: Headline
+                widget: string
+                hint: "Short summary, e.g. Ammo Arc, War Fixes, Ranked Boards"
+              - name: version
+                label: Version
+                widget: string
+                required: false
+                hint: "Leave blank — it numbers itself (1.1, 1.2, 1.3…) and the banner updates automatically. Only fill this in to override."
+              - name: discord
+                label: Discord post link
+                widget: string
+                required: false
+                hint: "In Discord: right-click the changelog message → Copy Message Link. Powers the View in Discord button."
               - name: body
                 label: Notes
                 widget: markdown
-                hint: "Use ### New, ### Improved and ### Fixed headings with bullet points — they become the filters on the site."
+                hint: "Use ### New, ### Changes, ### Fixes and ### Note headings with bullet points. They become the sections (and filters) on the site."
+              - name: banner
+                label: Custom banner (optional)
+                widget: image
+                required: false
+                hint: "Leave empty to use the auto-numbered Parallel Studios banner."
 
   - name: team
     label: Team
