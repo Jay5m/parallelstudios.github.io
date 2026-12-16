@@ -21,6 +21,18 @@ logo_url: /logo.svg
 media_folder: uploads
 public_folder: /uploads
 
+# Shrink uploads before they're saved: big pasted PNGs can make the save
+# request too large for GitHub ("Failed to fetch").
+media_libraries:
+  default:
+    config:
+      transformations:
+        raster_image:
+          format: webp
+          quality: 85
+          width: 1920
+          height: 1920
+
 collections:
   - name: scripts
     label: Scripts
