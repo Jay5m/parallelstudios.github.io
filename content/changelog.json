@@ -1,10 +1,20 @@
 {
   "entries": [
     {
-      "date": "2026-11-08",
+      "date": "2026-12-15",
+      "title": "Parallel Studios Website",
       "version": "",
+      "discord": "",
+      "body": "### New\n\n- Re Published website with our new 2.0 version\n- Scripts Tab on site now updates every new script\n- Changelog page — every update to our scripts lands here\n- Live Discord member count and site views in the top bar has been fixed\n- Parallel Studios staff panel inside the website \n- Publish scripts threw the website \n- New tab to add new developers and staff in admin panel\n- Add changelogs in website\n- Change logs now send to discord server with custom ui",
+      "banner": ""
+    },
+    {
+      "date": "2026-11-08",
       "title": "New website",
-      "body": "### New\n- Rebuilt the Parallel Studios website from scratch\n- Team page with everyone currently developing at Parallel\n- Changelog page — every update to our scripts lands here\n- Make a ticket page that takes you straight to the right place in Discord\n- Live Discord member count and site views in the top bar"
+      "version": "",
+      "discord": "",
+      "body": "### New\n- Rebuilt the Parallel Studios website from scratch\n- Team page with everyone currently developing at Parallel\n- Changelog page — every update to our scripts lands here\n- Make a ticket page that takes you straight to the right place in Discord\n- Live Discord member count and site views in the top bar",
+      "banner": ""
     }
   ]
 }
