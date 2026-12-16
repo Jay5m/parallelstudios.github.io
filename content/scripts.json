@@ -27,6 +27,17 @@
           "href": "https://github.com/Jay5m/Parallel-Announcements"
         }
       ]
+    },
+    {
+      "name": "Rob Run Inspired Robbery System",
+      "status": "Released",
+      "summary": "12/11/26",
+      "description": "We made Rob Runs robbery system and ui and brought it to FiveM! Includes:\n\n- Rob Run UI\n- Rob Run Inventory ui (for robbing only, doesnt change servers inventory ui)\n- House Robbing\n- Store Robbing\n- Fence Selling\n- Super Cheap\n- Custom built in features\n- ESX\n- QB-CORE\n- QBOX\n\nTake your server up a notch with our new **Rob Run Inspired Robbery System**. And its a cheap price and a way to bring your server up a notch! Requirements: FiveM (Lua 5.4, Node 22)\n\nshowcase ([https://www.youtube.com/watch?v=6JbbXmoQ4-U](https://www.youtube.com/watch?v=6JbbXmoQ4-U))",
+      "image": "/uploads/pasted-image-1797401648618.webp",
+      "gallery": [],
+      "tags": [],
+      "features": [],
+      "links": []
     }
   ]
 }
