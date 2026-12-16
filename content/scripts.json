@@ -38,6 +38,17 @@
       "tags": [],
       "features": [],
       "links": []
+    },
+    {
+      "name": "Rob Run Inspired Ox Inventory Redesign",
+      "status": "Released",
+      "summary": "12/15/26",
+      "description": "We made Rob Runs Inventory system and ui and brought it to FiveM! Includes:\n\n- Full Ox Redesign\n- Custom Animations\n- Item Images\n- Custom Rarity's\n- Custom Gun store\n- Custom Black Market\n- Custom 24/7 Store\n- Stashes\n- Inventory Settings\n- Bag item To increase slots\n- Can config if you want slots to all be open, or locked.\n- Hotbar Item slots\n- ESX/QBCORE\n\nTake your server up a notch with our new **Rob Run Inspired Ox Inventory**. And its a cheap price and a way to bring your server up a notch! Requirements: FiveM (Lua 5.4, Node 22)\n\nshowcase : [https://youtu.be/wAYMKxbHzN0](https://youtu.be/wAYMKxbHzN0)",
+      "image": "/uploads/pasted-image-1797401756646.webp",
+      "gallery": [],
+      "tags": [],
+      "features": [],
+      "links": []
     }
   ]
 }
